@@ -5,6 +5,4 @@ const grades = [
   new ExamGrade(3, 'Физика', false, true),
 ];
 
-for (const grade of grades) {
-  grade.show();
-}
+grades.forEach((grade) => grade.show());
